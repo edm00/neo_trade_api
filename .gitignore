@@ -1,0 +1,6 @@
+/neovm/
+neovm
+__pycache__/
+*.pyc
+.vscode/
+.env
